@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "lyricszymu",
+  "version": "${version}",
+  "name": "Lyrics Zymu Custom",
+  "description": "Lightweight client-side Fabric tablet HUD with native YouTube Music account playback & synced lyrics, separated Photo & Screenshot gallery, and full in-game Minecraft Wiki.",
+  "authors": [
+    "Goriorio"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "Dev.lyricszymu.LyricsZymuClient"
+    ]
+  },
+  "mixins": [
+    "lyricszymu.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
